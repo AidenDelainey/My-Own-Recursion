@@ -1,0 +1,19 @@
+##-_-_-_-_-_-_-_-_-_-_-##
+## Spiral              ##
+## Aiden Delainey      ##
+## nov 4/2025          ##
+##_-_-_-_-_-_-_-_-_-_-_##
+
+
+### imports ###
+import turtle
+
+## functions ##
+def spin(line):
+    if line > 0: #end statment
+        turtle.forward(line) #moves forward 'line' length
+        turtle.right(89) #rotates 89 degrees
+        spin(line-1) #calls function again at 'line - 1' lenfth
+
+## Main Code ##
+spin(200)
